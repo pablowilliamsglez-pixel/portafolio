@@ -1,0 +1,1640 @@
+/* ==========================================
+   CONFIGURACIÓN GENERAL
+========================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+:root {
+
+    --fondo: #05070d;
+
+    --tarjeta: #0a0f18;
+
+    --borde: #1b293c;
+
+    --texto: #ffffff;
+
+    --secundario: #9aa4b2;
+
+    --verde: #00ff9d;
+
+}
+
+
+body {
+
+    background: var(--fondo);
+
+    color: var(--texto);
+
+    font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+
+    line-height: 1.6;
+
+}
+
+
+/* ==========================================
+   NAVEGACIÓN
+========================================== */
+
+header {
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 1000;
+
+    background:
+        rgba(5, 7, 13, 0.97);
+
+    border-bottom:
+        1px solid var(--borde);
+
+}
+
+
+.navbar {
+
+    max-width: 1200px;
+
+    margin: auto;
+
+    padding:
+        20px 30px;
+
+    display: flex;
+
+    justify-content:
+        space-between;
+
+    align-items:
+        center;
+
+}
+
+
+.logo {
+
+    font-size: 18px;
+
+    font-weight: bold;
+
+    letter-spacing: 2px;
+
+}
+
+
+.logo span {
+
+    color:
+        var(--verde);
+
+    margin-left: 5px;
+
+}
+
+
+.nav-links {
+
+    display: flex;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+
+}
+
+
+.nav-links a {
+
+    color:
+        var(--secundario);
+
+    text-decoration:
+        none;
+
+    margin-left:
+        22px;
+
+    font-size:
+        14px;
+
+    transition:
+        0.3s;
+
+}
+
+
+.nav-links a:hover {
+
+    color:
+        var(--verde);
+
+}
+
+
+/* ==========================================
+   HERO
+========================================== */
+
+.hero {
+
+    max-width:
+        1200px;
+
+    min-height:
+        85vh;
+
+    margin:
+        auto;
+
+    padding:
+        70px 30px;
+
+    display:
+        grid;
+
+    grid-template-columns:
+        1.15fr 0.85fr;
+
+    align-items:
+        center;
+
+    gap:
+        60px;
+
+}
+
+
+.subtitle {
+
+    color:
+        var(--verde);
+
+    font-weight:
+        bold;
+
+    letter-spacing:
+        2px;
+
+    font-size:
+        13px;
+
+}
+
+
+.subtitle span {
+
+    color:
+        white;
+
+    margin:
+        0 5px;
+
+}
+
+
+.hero h1 {
+
+    font-size:
+        clamp(42px, 5vw, 62px);
+
+    line-height:
+        1.05;
+
+    margin:
+        20px 0;
+
+}
+
+
+.hero h1 span {
+
+    display:
+        block;
+
+    color:
+        var(--verde);
+
+}
+
+
+.description {
+
+    color:
+        var(--secundario);
+
+    font-size:
+        17px;
+
+    max-width:
+        650px;
+
+}
+
+
+/* ==========================================
+   BOTONES
+========================================== */
+
+.buttons {
+
+    margin-top:
+        30px;
+
+}
+
+
+.btn {
+
+    display:
+        inline-block;
+
+    padding:
+        12px 23px;
+
+    border-radius:
+        5px;
+
+    text-decoration:
+        none;
+
+    font-weight:
+        bold;
+
+    margin-right:
+        8px;
+
+    transition:
+        0.3s;
+
+}
+
+
+.primary {
+
+    background:
+        var(--verde);
+
+    color:
+        var(--fondo);
+
+}
+
+
+.primary:hover {
+
+    transform:
+        translateY(-3px);
+
+    box-shadow:
+        0 10px 30px
+        rgba(0, 255, 157, 0.15);
+
+}
+
+
+.secondary {
+
+    color:
+        var(--verde);
+
+    border:
+        1px solid var(--verde);
+
+}
+
+
+.secondary:hover {
+
+    background:
+        var(--verde);
+
+    color:
+        var(--fondo);
+
+}
+
+
+/* ==========================================
+   TERMINAL
+========================================== */
+
+.terminal {
+
+    background:
+        var(--tarjeta);
+
+    border:
+        1px solid var(--borde);
+
+    border-radius:
+        9px;
+
+    overflow:
+        hidden;
+
+    box-shadow:
+        0 0 45px
+        rgba(0, 255, 157, 0.07);
+
+}
+
+
+.terminal-top {
+
+    height:
+        38px;
+
+    padding:
+        13px 15px;
+
+    border-bottom:
+        1px solid var(--borde);
+
+}
+
+
+.terminal-top span {
+
+    display:
+        inline-block;
+
+    width:
+        9px;
+
+    height:
+        9px;
+
+    border-radius:
+        50%;
+
+    background:
+        var(--verde);
+
+    margin-right:
+        5px;
+
+}
+
+
+.terminal-content {
+
+    padding:
+        24px;
+
+    font-family:
+        Consolas,
+        "Courier New",
+        monospace;
+
+    font-size:
+        14px;
+
+    color:
+        #b7c1d1;
+
+}
+
+
+.terminal-content p {
+
+    margin-bottom:
+        12px;
+
+}
+
+
+.terminal-content .green {
+
+    color:
+        var(--verde);
+
+    font-weight:
+        bold;
+
+}
+
+
+/* ==========================================
+   SECCIONES
+========================================== */
+
+.section {
+
+    max-width:
+        1200px;
+
+    margin:
+        auto;
+
+    padding:
+        90px 30px;
+
+}
+
+
+.section-title {
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    gap:
+        15px;
+
+    margin-bottom:
+        40px;
+
+}
+
+
+.section-title span {
+
+    color:
+        var(--verde);
+
+    font-family:
+        monospace;
+
+}
+
+
+.section-title h2 {
+
+    font-size:
+        34px;
+
+}
+
+
+/* ==========================================
+   SUBSECCIONES
+========================================== */
+
+.subsection-title {
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    gap:
+        15px;
+
+    margin-top:
+        65px;
+
+    margin-bottom:
+        28px;
+
+}
+
+
+.subsection-title span {
+
+    color:
+        var(--verde);
+
+    font-family:
+        monospace;
+
+}
+
+
+.subsection-title h3 {
+
+    font-size:
+        24px;
+
+}
+
+
+/* ==========================================
+   FORMACIÓN
+========================================== */
+
+.education-grid {
+
+    display:
+        grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap:
+        22px;
+
+}
+
+
+.education-card {
+
+    background:
+        var(--tarjeta);
+
+    border:
+        1px solid var(--borde);
+
+    border-radius:
+        8px;
+
+    padding:
+        28px;
+
+    transition:
+        0.3s;
+
+}
+
+
+.education-card:hover {
+
+    transform:
+        translateY(-6px);
+
+    border-color:
+        var(--verde);
+
+    box-shadow:
+        0 10px 30px
+        rgba(0, 255, 157, 0.06);
+
+}
+
+
+.education-icon {
+
+    color:
+        var(--verde);
+
+    font-family:
+        monospace;
+
+    margin-bottom:
+        18px;
+
+}
+
+
+.education-card h3 {
+
+    font-size:
+        21px;
+
+    margin-bottom:
+        12px;
+
+}
+
+
+.education-card p {
+
+    color:
+        var(--secundario);
+
+    font-size:
+        14px;
+
+}
+
+
+.education-type {
+
+    display:
+        block;
+
+    margin-top:
+        20px;
+
+    color:
+        var(--verde);
+
+    font-size:
+        10px;
+
+    letter-spacing:
+        1px;
+
+}
+
+
+/* ==========================================
+   CERTIFICACIONES
+========================================== */
+
+.certifications {
+
+    display:
+        grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap:
+        18px;
+
+}
+
+
+.certification-card {
+
+    background:
+        var(--tarjeta);
+
+    border:
+        1px solid var(--borde);
+
+    padding:
+        25px;
+
+    border-radius:
+        8px;
+
+    transition:
+        0.3s;
+
+}
+
+
+.certification-card:hover {
+
+    border-color:
+        var(--verde);
+
+    transform:
+        translateY(-4px);
+
+}
+
+
+.certification-number {
+
+    color:
+        var(--verde);
+
+    font-family:
+        monospace;
+
+    margin-bottom:
+        12px;
+
+}
+
+
+.certification-card h3 {
+
+    font-size:
+        18px;
+
+    margin-bottom:
+        7px;
+
+}
+
+
+.certification-card p {
+
+    color:
+        var(--secundario);
+
+}
+
+
+.certification-card span {
+
+    display:
+        block;
+
+    margin-top:
+        8px;
+
+    color:
+        var(--verde);
+
+    font-size:
+        12px;
+
+}
+
+
+/* ==========================================
+   FORMACIÓN INTERNACIONAL
+========================================== */
+
+.international-card {
+
+    max-width:
+        750px;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    gap:
+        22px;
+
+    background:
+        var(--tarjeta);
+
+    border:
+        1px solid var(--borde);
+
+    border-left:
+        3px solid var(--verde);
+
+    padding:
+        27px;
+
+    border-radius:
+        7px;
+
+}
+
+
+.international-icon {
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    min-width:
+        52px;
+
+    height:
+        52px;
+
+    border:
+        1px solid var(--verde);
+
+    color:
+        var(--verde);
+
+    font-family:
+        monospace;
+
+    font-weight:
+        bold;
+
+}
+
+
+.international-card h3 {
+
+    font-size:
+        21px;
+
+    margin-bottom:
+        7px;
+
+}
+
+
+.international-card p {
+
+    color:
+        var(--secundario);
+
+    margin-bottom:
+        8px;
+
+}
+
+
+.international-card span {
+
+    color:
+        var(--verde);
+
+    font-size:
+        10px;
+
+    letter-spacing:
+        1px;
+
+}
+
+
+/* ==========================================
+   CORPORACIÓN TECNO
+========================================== */
+
+.company-section {
+
+    position:
+        relative;
+
+}
+
+
+.company-card {
+
+    display:
+        grid;
+
+    grid-template-columns:
+        0.8fr 1.2fr;
+
+    gap:
+        45px;
+
+    align-items:
+        center;
+
+    background:
+        var(--tarjeta);
+
+    border:
+        1px solid var(--borde);
+
+    border-left:
+        3px solid var(--verde);
+
+    border-radius:
+        10px;
+
+    padding:
+        40px;
+
+    transition:
+        0.3s;
+
+}
+
+
+.company-card:hover {
+
+    border-color:
+        var(--verde);
+
+    transform:
+        translateY(-5px);
+
+    box-shadow:
+        0 15px 40px
+        rgba(0, 255, 157, 0.07);
+
+}
+
+
+.company-logo {
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    background:
+        #ffffff;
+
+    border-radius:
+        8px;
+
+    min-height:
+        220px;
+
+    padding:
+        25px;
+
+}
+
+
+.company-logo img {
+
+    width:
+        100%;
+
+    max-width:
+        360px;
+
+    height:
+        auto;
+
+    object-fit:
+        contain;
+
+}
+
+
+.company-label {
+
+    color:
+        var(--verde);
+
+    font-family:
+        monospace;
+
+    font-size:
+        12px;
+
+    letter-spacing:
+        2px;
+
+    margin-bottom:
+        12px;
+
+}
+
+
+.company-content h3 {
+
+    font-size:
+        30px;
+
+    margin-bottom:
+        5px;
+
+}
+
+
+.company-content h4 {
+
+    color:
+        var(--verde);
+
+    font-size:
+        17px;
+
+    font-weight:
+        normal;
+
+    margin-bottom:
+        20px;
+
+}
+
+
+.company-content p {
+
+    color:
+        var(--secundario);
+
+    font-size:
+        16px;
+
+    max-width:
+        600px;
+
+}
+
+
+.company-description {
+
+    margin-top:
+        12px;
+
+}
+
+
+.company-services {
+
+    display:
+        flex;
+
+    flex-wrap:
+        wrap;
+
+    gap:
+        10px;
+
+    margin-top:
+        25px;
+
+}
+
+
+.company-services span {
+
+    padding:
+        7px 12px;
+
+    border:
+        1px solid var(--borde);
+
+    border-radius:
+        4px;
+
+    color:
+        var(--verde);
+
+    font-size:
+        12px;
+
+}
+
+
+.company-services span:hover {
+
+    border-color:
+        var(--verde);
+
+    background:
+        rgba(0, 255, 157, 0.04);
+
+}
+
+
+/* ==========================================
+   PROYECTOS
+========================================== */
+
+.projects {
+
+    display:
+        grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap:
+        22px;
+
+}
+
+
+.project-card {
+
+    background:
+        var(--tarjeta);
+
+    border:
+        1px solid var(--borde);
+
+    padding:
+        28px;
+
+    border-radius:
+        8px;
+
+    transition:
+        0.3s;
+
+}
+
+
+.project-card:hover {
+
+    transform:
+        translateY(-6px);
+
+    border-color:
+        var(--verde);
+
+    box-shadow:
+        0 10px 30px
+        rgba(0, 255, 157, 0.06);
+
+}
+
+
+.project-number {
+
+    color:
+        var(--verde);
+
+    font-family:
+        monospace;
+
+    margin-bottom:
+        18px;
+
+}
+
+
+.project-card h3 {
+
+    font-size:
+        21px;
+
+    margin-bottom:
+        12px;
+
+}
+
+
+.project-card p {
+
+    color:
+        var(--secundario);
+
+    font-size:
+        14px;
+
+}
+
+
+.technologies {
+
+    display:
+        flex;
+
+    flex-wrap:
+        wrap;
+
+    gap:
+        7px;
+
+    margin-top:
+        22px;
+
+}
+
+
+.technologies span {
+
+    padding:
+        5px 9px;
+
+    background:
+        #111827;
+
+    border-radius:
+        4px;
+
+    color:
+        var(--verde);
+
+    font-size:
+        11px;
+
+}
+
+
+.project-link {
+
+    display:
+        inline-block;
+
+    margin-top:
+        22px;
+
+    color:
+        var(--verde);
+
+    text-decoration:
+        none;
+
+    font-size:
+        13px;
+
+}
+
+
+.project-link:hover {
+
+    text-decoration:
+        underline;
+
+}
+
+
+/* ==========================================
+   HABILIDADES
+========================================== */
+
+.skills {
+
+    display:
+        flex;
+
+    flex-wrap:
+        wrap;
+
+    gap:
+        12px;
+
+}
+
+
+.skill {
+
+    padding:
+        13px 21px;
+
+    background:
+        var(--tarjeta);
+
+    border:
+        1px solid var(--borde);
+
+    border-radius:
+        5px;
+
+    font-size:
+        15px;
+
+    transition:
+        0.3s;
+
+}
+
+
+.skill:hover {
+
+    border-color:
+        var(--verde);
+
+    color:
+        var(--verde);
+
+    transform:
+        translateY(-3px);
+
+}
+
+
+/* ==========================================
+   PERFIL PROFESIONAL
+========================================== */
+
+.profile-grid {
+
+    display:
+        grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap:
+        22px;
+
+}
+
+
+.profile-box {
+
+    background:
+        var(--tarjeta);
+
+    border:
+        1px solid var(--borde);
+
+    padding:
+        28px;
+
+    border-radius:
+        8px;
+
+}
+
+
+.profile-box h3 {
+
+    color:
+        var(--verde);
+
+    margin-bottom:
+        13px;
+
+}
+
+
+.profile-box p {
+
+    color:
+        var(--secundario);
+
+    font-size:
+        14px;
+
+}
+
+
+/* ==========================================
+   CONTACTO
+========================================== */
+
+.contact {
+
+    text-align:
+        center;
+
+}
+
+
+.contact .section-title {
+
+    justify-content:
+        center;
+
+}
+
+
+.contact > p {
+
+    color:
+        var(--secundario);
+
+    margin-bottom:
+        28px;
+
+}
+
+
+.contact-buttons {
+
+    display:
+        flex;
+
+    justify-content:
+        center;
+
+    flex-wrap:
+        wrap;
+
+    gap:
+        8px;
+
+}
+
+
+/* ==========================================
+   PIE DE PÁGINA
+========================================== */
+
+footer {
+
+    padding:
+        30px;
+
+    text-align:
+        center;
+
+    border-top:
+        1px solid var(--borde);
+
+    color:
+        #6f7a89;
+
+    font-size:
+        13px;
+
+}
+
+
+footer p {
+
+    margin-bottom:
+        6px;
+
+}
+
+
+.footer-specialization {
+
+    margin-top:
+        14px;
+
+    color:
+        var(--verde);
+
+    font-family:
+        monospace;
+
+    font-size:
+        12px;
+
+    letter-spacing:
+        1px;
+
+}
+
+
+.footer-company {
+
+    margin-top:
+        8px;
+
+}
+
+
+.footer-company strong {
+
+    color:
+        #ffffff;
+
+}
+
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width: 950px) {
+
+    .hero {
+
+        grid-template-columns:
+            1fr;
+
+    }
+
+
+    .education-grid {
+
+        grid-template-columns:
+            1fr;
+
+    }
+
+
+    .projects {
+
+        grid-template-columns:
+            1fr;
+
+    }
+
+
+    .profile-grid {
+
+        grid-template-columns:
+            1fr;
+
+    }
+
+
+    .company-card {
+
+        grid-template-columns:
+            1fr;
+
+    }
+
+}
+
+
+@media (max-width: 700px) {
+
+    .navbar {
+
+        flex-direction:
+            column;
+
+        gap:
+            18px;
+
+    }
+
+
+    .nav-links {
+
+        justify-content:
+            center;
+
+        gap:
+            8px;
+
+    }
+
+
+    .nav-links a {
+
+        margin:
+            0 4px;
+
+        font-size:
+            13px;
+
+    }
+
+
+    .hero {
+
+        padding:
+            60px 20px;
+
+    }
+
+
+    .hero h1 {
+
+        font-size:
+            42px;
+
+    }
+
+
+    .description {
+
+        font-size:
+            16px;
+
+    }
+
+
+    .section {
+
+        padding:
+            70px 20px;
+
+    }
+
+
+    .section-title h2 {
+
+        font-size:
+            28px;
+
+    }
+
+
+    .certifications {
+
+        grid-template-columns:
+            1fr;
+
+    }
+
+
+    .international-card {
+
+        align-items:
+            flex-start;
+
+    }
+
+
+    .terminal-content {
+
+        padding:
+            20px;
+
+        font-size:
+            13px;
+
+    }
+
+
+    .btn {
+
+        margin-bottom:
+            10px;
+
+    }
+
+
+    .company-card {
+
+        padding:
+            25px;
+
+        gap:
+            25px;
+
+    }
+
+
+    .company-logo {
+
+        min-height:
+            160px;
+
+    }
+
+
+    .company-content h3 {
+
+        font-size:
+            25px;
+
+    }
+
+
+    .company-content h4 {
+
+        font-size:
+            15px;
+
+    }
+
+}
